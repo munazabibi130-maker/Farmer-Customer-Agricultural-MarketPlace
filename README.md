@@ -117,6 +117,5 @@ This project is being developed as part of an academic Software Engineering proj
 ## 📄 License
 
 This project is developed for educational purposes. Licensing and reuse terms can be defined as the project progresses.
-## Figma Link
-- https://www.figma.com/proto/9xT824cTPpQwUJc8EiLHhK/Farmer-Customer-Agricultural-Marketplace---UI-Prototype?node-id=22-3&t=5obJERV2ccn6xIOu-1&scaling=min-zoom&content-scaling=fixed&page-id=22%3A2&starting-point-node-id=22%3A3
-- 
+## Built By
+- Munaza Bibi
